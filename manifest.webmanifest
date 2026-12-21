@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "ZYNORA AI \u2014 Your Personal Assistant",
+  "short_name": "ZYNORA AI",
+  "description": "Your personal assistant for AI chat, voice and connected tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2d1b57",
+  "theme_color": "#5b3a98",
+  "icons": [
+    {
+      "src": "./1797825447369.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./1797825447369.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
